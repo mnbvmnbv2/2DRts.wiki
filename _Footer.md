@@ -1,1 +1,1 @@
-[Home](https://github.com/mnbvmnbv2/2DRts/wiki/)  |  [About](https://github.com/mnbvmnbv2/2DRts/wiki/About)  |  [Code](https://github.com/mnbvmnbv2/2DRts/wiki/Code)
+[Home](https://github.com/mnbvmnbv2/2DRts/wiki/)  |  [About](https://github.com/mnbvmnbv2/2DRts/wiki/About)  |  [Code](https://github.com/mnbvmnbv2/2DRts/wiki/Code)  |  [Plans](https://github.com/mnbvmnbv2/2DRts/wiki/Plans)
